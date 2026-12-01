@@ -3,7 +3,7 @@
  "summary": {
   "kind": {
    "other": {
-    "posts": 17,
+    "posts": 18,
     "median_eng": 0.99
    },
    "partnership": {
@@ -11,8 +11,8 @@
     "median_eng": 0.98
    },
    "educational": {
-    "posts": 10,
-    "median_eng": 1.17
+    "posts": 11,
+    "median_eng": 1.15
    },
    "greeting": {
     "posts": 10,
@@ -24,31 +24,31 @@
    },
    "opportunity": {
     "posts": 21,
-    "median_eng": 0.96
+    "median_eng": 0.97
    }
   },
   "series": {
    "-": {
-    "posts": 104,
+    "posts": 106,
     "median_eng": 0.99
    }
   },
   "by": {
    "team": {
-    "posts": 104,
+    "posts": 106,
     "median_eng": 0.99
    }
   },
   "photo": {
    "True": {
-    "posts": 71,
+    "posts": 72,
     "median_eng": 1.02
    },
    "False": {
-    "posts": 33,
+    "posts": 34,
     "median_eng": 0.93
    }
   }
  },
- "updated": 1796010655.5457973
+ "updated": 1796097015.001828
 }
