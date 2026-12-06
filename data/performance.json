@@ -7,7 +7,7 @@
     "median_eng": 1.0
    },
    "partnership": {
-    "posts": 41,
+    "posts": 42,
     "median_eng": 0.96
    },
    "educational": {
@@ -19,8 +19,8 @@
     "median_eng": 1.03
    },
    "event": {
-    "posts": 8,
-    "median_eng": 1.09
+    "posts": 9,
+    "median_eng": 1.0
    },
    "opportunity": {
     "posts": 22,
@@ -29,26 +29,26 @@
   },
   "series": {
    "-": {
-    "posts": 110,
+    "posts": 112,
     "median_eng": 0.99
    }
   },
   "by": {
    "team": {
-    "posts": 110,
+    "posts": 112,
     "median_eng": 0.99
    }
   },
   "photo": {
    "True": {
-    "posts": 75,
+    "posts": 76,
     "median_eng": 1.01
    },
    "False": {
-    "posts": 35,
+    "posts": 36,
     "median_eng": 0.92
    }
   }
  },
- "updated": 1796442617.3805358
+ "updated": 1796529016.508069
 }
