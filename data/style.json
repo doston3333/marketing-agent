@@ -1,31 +1,31 @@
 {
  "telegram_human": {
-  "posts": 94,
+  "posts": 102,
   "sentence_words_mean": 11.1,
   "sentence_words_p90": 19,
-  "emoji_per_100_words": 9.56,
+  "emoji_per_100_words": 9.72,
   "questions_per_post": 0.23,
-  "exclamations_per_post": 0.51,
+  "exclamations_per_post": 0.55,
   "lines_per_post": 7.9,
   "hooks": {
-   "emoji_start": 0.7,
+   "emoji_start": 0.73,
    "number_start": 0.07,
    "question_start": 0.05
   }
  },
  "agent_drafts": {
-  "posts": 39,
-  "sentence_words_mean": 9.1,
-  "sentence_words_p90": 14,
-  "emoji_per_100_words": 3.92,
-  "questions_per_post": 0.67,
+  "posts": 46,
+  "sentence_words_mean": 9.4,
+  "sentence_words_p90": 15,
+  "emoji_per_100_words": 3.66,
+  "questions_per_post": 0.74,
   "exclamations_per_post": 0.0,
-  "lines_per_post": 17.7,
+  "lines_per_post": 17.9,
   "hooks": {
-   "emoji_start": 0.36,
-   "number_start": 0.1,
-   "question_start": 0.03
+   "emoji_start": 0.46,
+   "number_start": 0.11,
+   "question_start": 0.02
   }
  },
- "updated": 1796010662.0691955
+ "updated": 1796615419.798642
 }

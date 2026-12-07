@@ -2,206 +2,206 @@
  "phrases": [
   [
    "aistation aistationuz",
-   38,
-   183.2
+   45,
+   199.6
+  ],
+  [
+   "aistationuz ai",
+   13,
+   57.7
+  ],
+  [
+   "aistation aistationuz ai",
+   12,
+   53.2
   ],
   [
    "aistationuz startap",
    11,
-   53.0
-  ],
-  [
-   "aistationuz ai",
-   11,
-   53.0
+   48.8
   ],
   [
    "aistation aistationuz startap",
    11,
-   53.0
-  ],
-  [
-   "aistation aistationuz ai",
-   10,
-   48.2
+   48.8
   ],
   [
    "yuboring aistation",
    9,
-   43.4
+   39.9
   ],
   [
    "yuboring aistation aistationuz",
    9,
-   43.4
-  ],
-  [
-   "build launch",
-   24,
-   38.6
-  ],
-  [
-   "learn build",
-   24,
-   38.6
+   39.9
   ],
   [
    "launch scale",
    24,
-   38.6
+   35.5
+  ],
+  [
+   "build launch",
+   24,
+   35.5
+  ],
+  [
+   "learn build",
+   24,
+   35.5
   ],
   [
    "build launch scale",
    24,
-   38.6
+   35.5
   ],
   [
    "learn build launch",
    24,
-   38.6
+   35.5
   ],
   [
    "learn build launch scale",
    24,
-   38.6
+   35.5
   ],
   [
    "ma’lumotiga ko‘ra",
    7,
-   33.7
-  ],
-  [
-   "intellekt bo‘yicha",
-   6,
-   28.9
-  ],
-  [
-   "yangiliklarni bilish",
-   6,
-   28.9
-  ],
-  [
-   "so‘nggi yangiliklarni",
-   6,
-   28.9
-  ],
-  [
-   "uchun sahifamizga",
-   6,
-   28.9
-  ],
-  [
-   "bo‘yicha so‘nggi",
-   6,
-   28.9
-  ],
-  [
-   "obuna bo‘ling",
-   6,
-   28.9
+   31.0
   ],
   [
    "bo‘ling aistation",
    6,
-   28.9
+   26.6
+  ],
+  [
+   "intellekt bo‘yicha",
+   6,
+   26.6
   ],
   [
    "sahifamizga obuna",
    6,
-   28.9
+   26.6
   ],
   [
-   "uchun sahifamizga obuna",
+   "so‘nggi yangiliklarni",
    6,
-   28.9
+   26.6
   ],
   [
-   "bo‘ling aistation aistationuz",
+   "bo‘yicha so‘nggi",
    6,
-   28.9
+   26.6
   ],
   [
-   "intellekt bo‘yicha so‘nggi",
+   "obuna bo‘ling",
    6,
-   28.9
+   26.6
   ],
   [
-   "bo‘yicha so‘nggi yangiliklarni",
+   "yangiliklarni bilish",
    6,
-   28.9
+   26.6
   ],
   [
-   "sahifamizga obuna bo‘ling",
+   "uchun sahifamizga",
    6,
-   28.9
+   26.6
   ],
   [
-   "bilish uchun sahifamizga",
+   "aistationuz ai startap",
    6,
-   28.9
+   26.6
   ],
   [
    "obuna bo‘ling aistation",
    6,
-   28.9
+   26.6
   ],
   [
-   "sun’iy intellekt bo‘yicha",
+   "sahifamizga obuna bo‘ling",
    6,
-   28.9
+   26.6
   ],
   [
-   "so‘nggi yangiliklarni bilish",
+   "bilish uchun sahifamizga",
    6,
-   28.9
+   26.6
+  ],
+  [
+   "bo‘ling aistation aistationuz",
+   6,
+   26.6
   ],
   [
    "yangiliklarni bilish uchun",
    6,
-   28.9
+   26.6
   ],
   [
-   "bo‘yicha so‘nggi yangiliklarni bilish",
+   "intellekt bo‘yicha so‘nggi",
    6,
-   28.9
+   26.6
   ],
   [
-   "yangiliklarni bilish uchun sahifamizga",
+   "so‘nggi yangiliklarni bilish",
    6,
-   28.9
+   26.6
+  ],
+  [
+   "uchun sahifamizga obuna",
+   6,
+   26.6
+  ],
+  [
+   "bo‘yicha so‘nggi yangiliklarni",
+   6,
+   26.6
+  ],
+  [
+   "sun’iy intellekt bo‘yicha",
+   6,
+   26.6
   ],
   [
    "so‘nggi yangiliklarni bilish uchun",
    6,
-   28.9
-  ],
-  [
-   "sahifamizga obuna bo‘ling aistation",
-   6,
-   28.9
-  ],
-  [
-   "obuna bo‘ling aistation aistationuz",
-   6,
-   28.9
-  ],
-  [
-   "intellekt bo‘yicha so‘nggi yangiliklarni",
-   6,
-   28.9
-  ],
-  [
-   "bilish uchun sahifamizga obuna",
-   6,
-   28.9
+   26.6
   ],
   [
    "sun’iy intellekt bo‘yicha so‘nggi",
    6,
-   28.9
+   26.6
+  ],
+  [
+   "intellekt bo‘yicha so‘nggi yangiliklarni",
+   6,
+   26.6
+  ],
+  [
+   "uchun sahifamizga obuna bo‘ling",
+   6,
+   26.6
+  ],
+  [
+   "bo‘yicha so‘nggi yangiliklarni bilish",
+   6,
+   26.6
+  ],
+  [
+   "sahifamizga obuna bo‘ling aistation",
+   6,
+   26.6
+  ],
+  [
+   "obuna bo‘ling aistation aistationuz",
+   6,
+   26.6
   ]
  ],
- "agent_texts": 39,
- "human_texts": 94,
- "updated": 1796010662.1111217
+ "agent_texts": 46,
+ "human_texts": 102,
+ "updated": 1796615419.8379369
 }
