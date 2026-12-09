@@ -15,33 +15,33 @@
     "median_eng": 1.16
    },
    "greeting": {
-    "posts": 10,
-    "median_eng": 1.03
+    "posts": 11,
+    "median_eng": 1.02
    },
    "event": {
     "posts": 9,
     "median_eng": 1.01
    },
    "opportunity": {
-    "posts": 22,
-    "median_eng": 1.03
+    "posts": 23,
+    "median_eng": 0.94
    }
   },
   "series": {
    "-": {
-    "posts": 115,
+    "posts": 117,
     "median_eng": 0.98
    }
   },
   "by": {
    "team": {
-    "posts": 115,
+    "posts": 117,
     "median_eng": 0.98
    }
   },
   "photo": {
    "True": {
-    "posts": 76,
+    "posts": 78,
     "median_eng": 1.02
    },
    "False": {
@@ -50,5 +50,5 @@
    }
   }
  },
- "updated": 1796701816.811711
+ "updated": 1796788215.5666184
 }
