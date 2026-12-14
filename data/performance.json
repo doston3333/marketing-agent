@@ -7,16 +7,16 @@
     "median_eng": 0.96
    },
    "partnership": {
-    "posts": 43,
-    "median_eng": 0.95
+    "posts": 45,
+    "median_eng": 0.93
    },
    "educational": {
     "posts": 11,
     "median_eng": 1.17
    },
    "greeting": {
-    "posts": 12,
-    "median_eng": 1.04
+    "posts": 13,
+    "median_eng": 1.03
    },
    "event": {
     "posts": 9,
@@ -29,26 +29,26 @@
   },
   "series": {
    "-": {
-    "posts": 118,
-    "median_eng": 0.99
+    "posts": 121,
+    "median_eng": 0.96
    }
   },
   "by": {
    "team": {
-    "posts": 118,
-    "median_eng": 0.99
+    "posts": 121,
+    "median_eng": 0.96
    }
   },
   "photo": {
    "True": {
-    "posts": 79,
+    "posts": 81,
     "median_eng": 1.01
    },
    "False": {
-    "posts": 39,
+    "posts": 40,
     "median_eng": 0.86
    }
   }
  },
- "updated": 1797133817.448497
+ "updated": 1797220218.3949535
 }
