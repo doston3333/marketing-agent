@@ -1,54 +1,54 @@
 {
- "channel_median_views": 170,
+ "channel_median_views": 169.0,
  "summary": {
   "kind": {
    "other": {
     "posts": 20,
-    "median_eng": 0.97
+    "median_eng": 0.98
    },
    "partnership": {
     "posts": 46,
-    "median_eng": 0.95
+    "median_eng": 0.96
    },
    "educational": {
     "posts": 11,
-    "median_eng": 1.19
+    "median_eng": 1.2
    },
    "greeting": {
     "posts": 13,
-    "median_eng": 1.04
+    "median_eng": 1.05
    },
    "event": {
     "posts": 9,
-    "median_eng": 1.03
+    "median_eng": 1.04
    },
    "opportunity": {
     "posts": 23,
-    "median_eng": 0.96
+    "median_eng": 0.97
    }
   },
   "series": {
    "-": {
     "posts": 122,
-    "median_eng": 0.98
+    "median_eng": 0.99
    }
   },
   "by": {
    "team": {
     "posts": 122,
-    "median_eng": 0.98
+    "median_eng": 0.99
    }
   },
   "photo": {
    "True": {
     "posts": 82,
-    "median_eng": 1.02
+    "median_eng": 1.03
    },
    "False": {
     "posts": 40,
-    "median_eng": 0.87
+    "median_eng": 0.88
    }
   }
  },
- "updated": 1797479418.2428489
+ "updated": 1797565819.634295
 }
