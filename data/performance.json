@@ -1,14 +1,14 @@
 {
- "channel_median_views": 166,
+ "channel_median_views": 165.5,
  "summary": {
   "kind": {
    "other": {
     "posts": 20,
-    "median_eng": 0.99
+    "median_eng": 1.0
    },
    "partnership": {
     "posts": 50,
-    "median_eng": 0.96
+    "median_eng": 0.97
    },
    "educational": {
     "posts": 11,
@@ -30,13 +30,13 @@
   "series": {
    "-": {
     "posts": 126,
-    "median_eng": 0.99
+    "median_eng": 1.0
    }
   },
   "by": {
    "team": {
     "posts": 126,
-    "median_eng": 0.99
+    "median_eng": 1.0
    }
   },
   "photo": {
@@ -50,5 +50,5 @@
    }
   }
  },
- "updated": 1798257017.185786
+ "updated": 1798343422.9361174
 }
