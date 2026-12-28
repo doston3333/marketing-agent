@@ -2,206 +2,206 @@
  "phrases": [
   [
    "aistation aistationuz",
-   45,
-   199.6
+   62,
+   222.4
   ],
   [
    "aistationuz ai",
-   13,
-   57.7
+   19,
+   68.2
   ],
   [
    "aistation aistationuz ai",
+   18,
+   64.6
+  ],
+  [
+   "fikringizni izohlarda",
    12,
-   53.2
+   43.0
   ],
   [
    "aistationuz startap",
    11,
-   48.8
+   39.5
+  ],
+  [
+   "izohlarda qoldiring",
+   11,
+   39.5
+  ],
+  [
+   "qoldiring aistation",
+   11,
+   39.5
+  ],
+  [
+   "e’lon qildi",
+   11,
+   39.5
   ],
   [
    "aistation aistationuz startap",
    11,
-   48.8
+   39.5
+  ],
+  [
+   "qoldiring aistation aistationuz",
+   11,
+   39.5
+  ],
+  [
+   "izohlarda qoldiring aistation",
+   11,
+   39.5
+  ],
+  [
+   "fikringizni izohlarda qoldiring",
+   11,
+   39.5
+  ],
+  [
+   "fikringizni izohlarda qoldiring aistation",
+   11,
+   39.5
+  ],
+  [
+   "izohlarda qoldiring aistation aistationuz",
+   11,
+   39.5
   ],
   [
    "yuboring aistation",
    9,
-   39.9
+   32.3
   ],
   [
    "yuboring aistation aistationuz",
    9,
-   39.9
+   32.3
   ],
   [
    "launch scale",
    24,
-   35.5
+   28.7
   ],
   [
    "build launch",
    24,
-   35.5
+   28.7
   ],
   [
    "learn build",
    24,
-   35.5
+   28.7
+  ],
+  [
+   "ham bor",
+   8,
+   28.7
+  ],
+  [
+   "aistationuz anthropic",
+   8,
+   28.7
+  ],
+  [
+   "station studioda",
+   8,
+   28.7
+  ],
+  [
+   "ai orqali",
+   8,
+   28.7
+  ],
+  [
+   "beramiz aistation",
+   8,
+   28.7
+  ],
+  [
+   "muammolarni hal",
+   8,
+   28.7
+  ],
+  [
+   "startuperlarga ai",
+   8,
+   28.7
+  ],
+  [
+   "mahsulotgacha olib",
+   8,
+   28.7
+  ],
+  [
+   "qilayotgan startaplar",
+   8,
+   28.7
+  ],
+  [
+   "biz startuperlarga",
+   8,
+   28.7
+  ],
+  [
+   "studioda biz",
+   8,
+   28.7
+  ],
+  [
+   "startaplar qurilmoqda",
+   8,
+   28.7
+  ],
+  [
+   "hal qilayotgan",
+   8,
+   28.7
+  ],
+  [
+   "orqali real",
+   8,
+   28.7
+  ],
+  [
+   "yordam beramiz",
+   8,
+   28.7
+  ],
+  [
+   "real muammolarni",
+   8,
+   28.7
+  ],
+  [
+   "startapni g‘oyadan",
+   8,
+   28.7
+  ],
+  [
+   "asosidagi startapni",
+   8,
+   28.7
+  ],
+  [
+   "g‘oyadan mahsulotgacha",
+   8,
+   28.7
+  ],
+  [
+   "dunyoda ai",
+   8,
+   28.7
   ],
   [
    "build launch scale",
    24,
-   35.5
-  ],
-  [
-   "learn build launch",
-   24,
-   35.5
-  ],
-  [
-   "learn build launch scale",
-   24,
-   35.5
-  ],
-  [
-   "ma’lumotiga ko‘ra",
-   7,
-   31.0
-  ],
-  [
-   "bo‘ling aistation",
-   6,
-   26.6
-  ],
-  [
-   "intellekt bo‘yicha",
-   6,
-   26.6
-  ],
-  [
-   "sahifamizga obuna",
-   6,
-   26.6
-  ],
-  [
-   "so‘nggi yangiliklarni",
-   6,
-   26.6
-  ],
-  [
-   "bo‘yicha so‘nggi",
-   6,
-   26.6
-  ],
-  [
-   "obuna bo‘ling",
-   6,
-   26.6
-  ],
-  [
-   "yangiliklarni bilish",
-   6,
-   26.6
-  ],
-  [
-   "uchun sahifamizga",
-   6,
-   26.6
-  ],
-  [
-   "aistationuz ai startap",
-   6,
-   26.6
-  ],
-  [
-   "obuna bo‘ling aistation",
-   6,
-   26.6
-  ],
-  [
-   "sahifamizga obuna bo‘ling",
-   6,
-   26.6
-  ],
-  [
-   "bilish uchun sahifamizga",
-   6,
-   26.6
-  ],
-  [
-   "bo‘ling aistation aistationuz",
-   6,
-   26.6
-  ],
-  [
-   "yangiliklarni bilish uchun",
-   6,
-   26.6
-  ],
-  [
-   "intellekt bo‘yicha so‘nggi",
-   6,
-   26.6
-  ],
-  [
-   "so‘nggi yangiliklarni bilish",
-   6,
-   26.6
-  ],
-  [
-   "uchun sahifamizga obuna",
-   6,
-   26.6
-  ],
-  [
-   "bo‘yicha so‘nggi yangiliklarni",
-   6,
-   26.6
-  ],
-  [
-   "sun’iy intellekt bo‘yicha",
-   6,
-   26.6
-  ],
-  [
-   "so‘nggi yangiliklarni bilish uchun",
-   6,
-   26.6
-  ],
-  [
-   "sun’iy intellekt bo‘yicha so‘nggi",
-   6,
-   26.6
-  ],
-  [
-   "intellekt bo‘yicha so‘nggi yangiliklarni",
-   6,
-   26.6
-  ],
-  [
-   "uchun sahifamizga obuna bo‘ling",
-   6,
-   26.6
-  ],
-  [
-   "bo‘yicha so‘nggi yangiliklarni bilish",
-   6,
-   26.6
-  ],
-  [
-   "sahifamizga obuna bo‘ling aistation",
-   6,
-   26.6
-  ],
-  [
-   "obuna bo‘ling aistation aistationuz",
-   6,
-   26.6
+   28.7
   ]
  ],
- "agent_texts": 46,
- "human_texts": 102,
- "updated": 1796615419.8379369
+ "agent_texts": 63,
+ "human_texts": 113,
+ "updated": 1798429833.2417295
 }
