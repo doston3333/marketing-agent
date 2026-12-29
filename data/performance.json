@@ -1,5 +1,5 @@
 {
- "channel_median_views": 165.5,
+ "channel_median_views": 165,
  "summary": {
   "kind": {
    "other": {
@@ -20,7 +20,7 @@
    },
    "event": {
     "posts": 9,
-    "median_eng": 1.06
+    "median_eng": 1.07
    },
    "opportunity": {
     "posts": 23,
@@ -46,9 +46,9 @@
    },
    "False": {
     "posts": 42,
-    "median_eng": 0.89
+    "median_eng": 0.9
    }
   }
  },
- "updated": 1798429825.4809453
+ "updated": 1798516227.378617
 }
