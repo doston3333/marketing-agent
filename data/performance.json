@@ -1,10 +1,10 @@
 {
- "channel_median_views": 165,
+ "channel_median_views": 166,
  "summary": {
   "kind": {
    "other": {
     "posts": 20,
-    "median_eng": 1.0
+    "median_eng": 0.99
    },
    "partnership": {
     "posts": 50,
@@ -20,7 +20,7 @@
    },
    "event": {
     "posts": 9,
-    "median_eng": 1.07
+    "median_eng": 1.06
    },
    "opportunity": {
     "posts": 23,
@@ -42,13 +42,13 @@
   "photo": {
    "True": {
     "posts": 84,
-    "median_eng": 1.04
+    "median_eng": 1.05
    },
    "False": {
     "posts": 42,
-    "median_eng": 0.9
+    "median_eng": 0.89
    }
   }
  },
- "updated": 1798602632.0864892
+ "updated": 1798689035.6804008
 }
