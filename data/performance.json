@@ -1,5 +1,5 @@
 {
- "channel_median_views": 167,
+ "channel_median_views": 166.5,
  "summary": {
   "kind": {
    "other": {
@@ -7,7 +7,7 @@
     "median_eng": 0.99
    },
    "partnership": {
-    "posts": 50,
+    "posts": 51,
     "median_eng": 0.96
    },
    "educational": {
@@ -20,7 +20,7 @@
    },
    "event": {
     "posts": 9,
-    "median_eng": 1.05
+    "median_eng": 1.06
    },
    "opportunity": {
     "posts": 23,
@@ -29,20 +29,20 @@
   },
   "series": {
    "-": {
-    "posts": 126,
+    "posts": 127,
     "median_eng": 1.0
    }
   },
   "by": {
    "team": {
-    "posts": 126,
+    "posts": 127,
     "median_eng": 1.0
    }
   },
   "photo": {
    "True": {
-    "posts": 84,
-    "median_eng": 1.04
+    "posts": 85,
+    "median_eng": 1.03
    },
    "False": {
     "posts": 42,
@@ -50,5 +50,5 @@
    }
   }
  },
- "updated": 1798775421.2551847
+ "updated": 1798861822.2818723
 }
